@@ -1,0 +1,12 @@
+# Unreal
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Visual Studio
+.vs/
+*.sln
+*.slnx
+*.user
