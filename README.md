@@ -14,3 +14,12 @@ Unreal Engine 5.8 and C++. The code is in `Source` in each folder, looks and num
 | [IslandShaper](IslandShaper) | Shape the land, build stations, trains find the way (A*) | Left / right click - raise / lower, 1 2 3 - tools, WASD - camera, R - new world |
 
 To open a project, right click the `.uproject`, generate the Visual Studio files and build it.
+
+## Screenshots
+
+| | |
+|---|---|
+| **Pebble**<br>![Pebble](screenshots/pebble.jpg) | **TopDownShooter**<br>![TopDownShooter](screenshots/top-down-shooter.jpg) |
+| **TurnBasedGame**<br>![TurnBasedGame](screenshots/turn-based-game.jpg) | **FamilySim**<br>![FamilySim](screenshots/family-sim.jpg) |
+| **RivalTribes**<br>![RivalTribes](screenshots/rival-tribes.jpg) | **CryptHero**<br>![CryptHero](screenshots/crypt-hero.jpg) |
+| **IslandShaper**<br>![IslandShaper](screenshots/island-shaper.jpg) |  |
